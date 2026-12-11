@@ -13,7 +13,7 @@
 # cross-compiles for $TARGETARCH, so a multi-arch `docker buildx build`
 # does not run rustc under QEMU.
 
-FROM --platform=$BUILDPLATFORM rust:1-trixie@sha256:223cc32ddca8f3ee90c436dbc94b6b5f052ea7f9653c5201e9612f08ad7d21b8 AS build
+FROM --platform=$BUILDPLATFORM rust:1-trixie@sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2 AS build
 ARG TARGETARCH
 WORKDIR /src
 
