@@ -56,7 +56,7 @@ RUN case "$TARGETARCH" in \
     && echo "$sha  /go2rtc" | sha256sum -c - \
     && chmod +x /go2rtc
 
-FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 
 # Nothing in here needs root. The supervisor and every unit run as this
 # user. 1000 is the first login user on most single-user hosts, so a house
